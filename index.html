@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pending Memories</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f9f9f9;
+      color: #333;
+      text-align: center;
+    }
+
+    .container {
+      padding: 30px;
+      border: 2px dashed #bbb;
+      border-radius: 12px;
+      background: #fff;
+      max-width: 400px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #666;
+    }
+
+    .blink {
+      animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0.5;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="blink">⏳ Pending...</h1>
+    <p>Empty... don’t have content yet.<br>  
+    We can work on it to have content,<br>  
+    like our memories together. 💕</p>
+  </div>
+</body>
+</html>
